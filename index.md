@@ -1,5 +1,7 @@
 # Radial Brake
 
+Published May 15, 2026
+
 
 
 Radial brake dampens the radial component of the update vector, in my experiments by a factor `OUTWARD_SCALE_FACTOR = 0.5`. 
